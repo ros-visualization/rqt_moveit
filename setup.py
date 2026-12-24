@@ -34,5 +34,10 @@ setup(
         'An rqt-based tool that assists monitoring tasks for MoveIt2 motion planner developers and users.'
     ),
     license='BSD',
+    extras_require={
+        'test': [
+            'pytest'
+        ]
+    },
     scripts=['scripts/rqt_moveit'],
 )
